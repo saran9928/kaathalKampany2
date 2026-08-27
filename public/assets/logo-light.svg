@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg-circle { fill: none; stroke: #FFFFEE; stroke-width: 14; }
+      .brand-text { fill: #FFFFEE; font-family: 'Manrope', 'Inter', sans-serif; font-weight: 700; }
+      .icon-path { fill: #FFFFEE; }
+    </style>
+  </defs>
+
+  <!-- Outer Circle -->
+  <circle cx="200" cy="200" r="186" class="bg-circle" />
+
+  <!-- Top Text: The -->
+  <text x="200" y="108" text-anchor="middle" class="brand-text" font-size="34" letter-spacing="2">The</text>
+
+  <!-- Central Symbol: Malayalam 'ക' with Heart emblem -->
+  <g transform="translate(200, 205) scale(1.05)" class="icon-path">
+    <!-- Center heart-loop Malayalam emblem -->
+    <path d="M 0,-52 
+             C 12,-74 38,-72 50,-52 
+             C 64,-30 60,0 38,24 
+             C 24,40 4,52 0,56 
+             C -4,52 -24,40 -38,24 
+             C -60,0 -64,-30 -50,-52 
+             C -38,-72 -12,-74 0,-52 Z" 
+          fill="none" stroke="#FFFFEE" stroke-width="12" stroke-linejoin="round" />
+
+    <!-- Heart interior fill/cutout -->
+    <path d="M 0,-34
+             C 8,-48 24,-46 30,-34
+             C 38,-20 34,0 20,16
+             C 10,27 2,34 0,36
+             C -2,34 -10,27 -20,16
+             C -34,0 -38,-20 -30,-34
+             C -24,-46 -8,-48 0,-34 Z" 
+          fill="#FFFFEE" />
+
+    <!-- Left sweeping Malayalam loop curve 'ക' -->
+    <path d="M -44,4 C -68,14 -115,-4 -105,-40 C -95,-76 -48,-62 -36,-38" 
+          fill="none" stroke="#FFFFEE" stroke-width="15" stroke-linecap="round" />
+
+    <!-- Right sweeping Malayalam loop curve 'ക' -->
+    <path d="M 44,4 C 68,14 115,-4 105,-40 C 95,-76 48,-62 36,-38" 
+          fill="none" stroke="#FFFFEE" stroke-width="15" stroke-linecap="round" />
+  </g>
+
+  <!-- Bottom Text: KAMPANY -->
+  <text x="200" y="302" text-anchor="middle" class="brand-text" font-size="34" letter-spacing="4">KAMPANY</text>
+</svg>
